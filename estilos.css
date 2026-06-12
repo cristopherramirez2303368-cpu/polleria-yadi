@@ -1,0 +1,178 @@
+/* Variables de Color Basadas en el Anuncio */
+:root {
+    --verde-campo: #4CAF50;
+    --verde-oscuro: #2E7D32;
+    --cafe-principal: #11698d;
+    --cafe-oscuro: #141293;
+    --naranja-acento: #FF9800;
+    --blanco-fondo: #F5F5F5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--blanco-fondo);
+    color: #333;
+}
+
+/* Encabezado / Hero */
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('img12.jpeg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.logo-container h1 {
+    font-size: 3rem;
+    color: #FFF;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    color: var(--naranja-acento);
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+    margin-bottom: 10px;
+}
+
+.desde {
+    font-size: 1rem;
+    background-color: var(--cafe-principal);
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    color: var(--cafe-oscuro);
+    margin-bottom: 25px;
+    font-size: 2rem;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--verde-campo);
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+/* Menú de Precios con CSS Grid */
+.menu-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.producto-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid var(--naranja-acento);
+    transition: transform 0.2s;
+}
+
+.producto-card:hover {
+    transform: translateY(-3px);
+}
+
+.producto-nombre {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--cafe-oscuro);
+}
+
+.producto-precio {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--verde-oscuro);
+}
+
+/* Sección Servicio a Domicilio con Flexbox */
+.domicilio-seccion {
+    background-color: var(--cafe-principal);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.domicilio-seccion h3 {
+    font-size: 1.8rem;
+    color: var(--naranja-acento);
+    margin-bottom: 15px;
+}
+
+.colonias-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+    margin-top: 15px;
+}
+
+.colonias-lista li {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+}
+
+/* Pie de Página / Contacto */
+footer {
+    background-color: var(--cafe-oscuro);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.contacto-link {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: background-color 0.2s;
+}
+
+.contacto-link:hover {
+    background-color: #128C7E;
+}
+
+.redes {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #BBB;
+}
